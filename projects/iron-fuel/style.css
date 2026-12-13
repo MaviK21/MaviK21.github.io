@@ -24,7 +24,7 @@ p { color: #494845; max-width: 62ch; font-weight: 400 }
 .hero { box-shadow: 0 18px 45px #25140924; cursor: zoom-in }
 .info { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5%; padding: 38px 0; border-top: 1px solid #ccc9c4 }
 .info h2 { font-size: 24px; margin-bottom: 12px }
-#screens, #tests { padding: 55px 0; border-top: 1px solid #ccc9c4 }
+#screens, #skills { padding: 55px 0; border-top: 1px solid #ccc9c4 }
 .bar { margin-bottom: 36px; flex-wrap: wrap }
 .switch { gap: 3px; padding: 4px; background: #e8e6e2; border-radius: 9px }
 .switch button { padding: 9px 16px; font-size: 15px; border-radius: 6px }
@@ -35,8 +35,9 @@ p { color: #494845; max-width: 62ch; font-weight: 400 }
 .grid button { text-align: left; font-weight: bold; cursor: zoom-in }
 .grid img { margin-bottom: 12px }
 .grid button:hover img, .hero:hover { box-shadow: 0 0 0 3px #d21c24 }
-#tests h2 { margin: 15px 0 30px }
-.info strong { font-size: clamp(30px, 3.4vw, 52px); letter-spacing: -.05em }
+#skills h2 { margin: 15px 0 30px }
+#skills .info { row-gap: 32px }
+#skills h3 { margin: 0 0 12px; font-size: clamp(21px, 2.2vw, 24px); line-height: 1.15; letter-spacing: -.04em; text-wrap: balance }
 .note { font-size: 14px; max-width: none }
 footer { border-top: 1px solid #ccc9c4 }
 .project { display: block; max-width: 840px; margin: 42px 0 }
@@ -63,5 +64,5 @@ body:has(dialog[open]) { overflow: hidden }
     .grid { grid-template-columns: 1fr; gap: 24px 12px }
     .grid button { font-size: 14px }
     .tools { padding: 8px; gap: 4px; font-size: 12px }
-    #screens, #tests { padding: 35px 0 }
+    #screens, #skills { padding: 35px 0 }
 }
