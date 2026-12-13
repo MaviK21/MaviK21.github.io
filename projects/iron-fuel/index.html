@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>IRON FUEL — интернет-магазин спортивного питания • MaviK21</title>
+    <meta name="description" content="Разработка магазина спортивного питания с автономным запуском, каталогом и оформлением заказов в SQLite. Галерея десктопной и мобильной версий.">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="gallery.js"></script>
+</head>
+<body>
+<main>
+    <header><a href="../../">← Портфолио</a><nav><a href="#screens">Галерея</a><a href="#tests">Проверки</a></nav></header>
+    <section class="intro">
+        <div>
+            <small>Веб-разработка / 2026</small>
+            <h1>IRON <em>FUEL</em></h1>
+            <p>Интернет-магазин спортивного питания с автономным запуском. Покупатель выбирает товары, видит экономию и получает номер заказа с контактами сотрудника.</p>
+            <a class="action" href="#screens">Смотреть интерфейс ↓</a>
+        </div>
+        <button class="hero" data-image="home" aria-label="Увеличить главную страницу"><img src="images/home.png" width="1920" height="1080" alt="Главная страница IRON FUEL"></button>
+    </section>
+    <section class="info">
+        <div><h2>Витрина</h2><p>15 товаров в шести категориях. Поиск по названию, фильтры наличия и категории, сортировка по цене и названию. Подробности открываются поверх выдачи.</p></div>
+        <div><h2>Покупка</h2><p>Корзина сохраняется в браузере. Сервер проверяет наличие, применяет скидки и записывает заказ одной транзакцией. Повтор запроса защищён от дублирования.</p></div>
+        <div><h2>Технологии</h2><p>HTML, CSS и JavaScript на клиенте. Node.js, Express и SQLite на сервере. Переносимая сборка для Windows x64 включает среду запуска и локальные ресурсы.</p></div>
+    </section>
+    <section id="screens">
+        <div class="bar"><h2>Интерфейс</h2>
+            <div class="switch"><button aria-pressed="true">Десктоп</button><button aria-pressed="false">Смартфон</button></div>
+        </div>
+        <div class="grid"></div>
+    </section>
+    <section id="tests">
+        <small>Контроль качества</small>
+        <h2>Проверка магазина</h2>
+        <div class="info">
+            <div><strong>548</strong><p>533 проверки интерфейса и 15 тестов SQLite и HTTP API пройдены успешно.</p></div>
+            <div><strong>25</strong><p>Пять страниц проверены на ширинах 375, 768, 1024, 1440 и 1920 пикселей.</p></div>
+            <div><strong>Windows 11</strong><p>В распакованной сборке проверены запуск, остановка, оформление и сохранение заказа после перезапуска.</p></div>
+        </div>
+        <p class="note">Учебный проект. Контакты магазина и сотрудников вымышлены. Для демонстрации заказа использована отдельная тестовая база.</p>
+    </section>
+    <footer><a href="../../">← Портфолио</a><a href="#">Наверх ↑</a></footer>
+</main>
+<dialog aria-labelledby="caption">
+    <div class="viewer">
+        <div class="tools"><button id="prev" aria-label="Предыдущий снимок">←</button><button id="next" aria-label="Следующий снимок">→</button><span id="caption"></span><button id="zoom">100%</button><button id="close" aria-label="Закрыть">×</button></div>
+        <div class="frame"><img alt=""></div>
+    </div>
+</dialog>
+</body>
+</html>
